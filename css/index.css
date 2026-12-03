@@ -1,0 +1,59 @@
+@charset "utf-8";
+
+/*
+Author: Liam Martin
+Date:   11/13/2026
+*/
+body {
+    color: white;
+}
+main {
+    column-count: 2;
+}
+div {
+    align-items: center;
+    margin: 10px;
+}
+img {
+    height: 60%;
+    width: 60%;
+}
+table {
+    height: 100%;
+    width: 100%;
+}
+td {
+    height: 300px;
+    width: 200px ;
+    margin: 10px;
+    align-items: center;
+    background: linear-gradient(to bottom right, black 20%, gray 40%, white) no-repeat;
+    border: 3px solid black;
+}
+input {
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0);
+    font-size: 2em;
+    box-shadow: inset black -10px -10px 20px;
+}
+footer {
+    text-align: center;
+    margin-top: 100px;
+}
+@media only screen and (max-width: 500px) {
+    main {
+        display: flex;
+        flex-direction: column;
+    }
+    td {
+        height: 100px;
+        width: 125px;
+    }
+    input {
+        font-size: 1em;
+    }
+    footer {
+        margin-top: 75px;
+    }
+}

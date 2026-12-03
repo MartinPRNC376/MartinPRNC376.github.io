@@ -1,0 +1,35 @@
+@charset "utf-8";
+
+/*
+Author: Liam Martin
+Date:   11/16/2026
+*/
+
+h1, h2 {
+    font-size: 2em;
+}
+p {
+    font-size: 1.7em;
+}
+section#imagebox{
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+}
+img {
+    width: 25%;
+    display: inline;
+}
+aside {
+    align-items: center;
+}
+
+
+@media only screen and (max-width: 500px) {
+    h1, h2 {
+        font-size: 1.5em;
+    }
+    p {
+        font-size: 1em;
+    }
+}
